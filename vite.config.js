@@ -8,9 +8,9 @@ export default defineConfig({
     build: {
         rolldownOptions: {
             input: {
-                index: 'index.html',
                 jeu: 'jeu.html',
                 contact: 'contact.html',
+                accueil: 'index.html'
             },
         },
     },
