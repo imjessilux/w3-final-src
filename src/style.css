@@ -3,6 +3,18 @@
 @import '@fontsource/balsamiq-sans';
 @import "lucide-static/font/lucide.css";
 
+@import '@fontsource/bungee';
+@import '@fontsource/nerko-one';
+@import '@fontsource/short-stack';
+
 @plugin "daisyui" {
   themes: coffee  --default, autumn;
+}
+
+
+
+
+header a {
+ font-family: 'Nerko One';
+ font-size: x-large;
 }
