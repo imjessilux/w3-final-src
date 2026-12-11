@@ -1,15 +1,21 @@
 import "./style.css"
 import { gsapAnimations } from "./gsap.js"
-
+import '@fontsource/bungee';
 
 gsapAnimations()
 
-// Page Le jeu seulement
-/* if (document.querySelector("#contaxt")) {
-  // animations de la page Le jeu
-} */
+const interrupteur = document.querySelector("#theme")
 
-// Page Le jeu seulement
-/* if (document.querySelector("#jeu")) {
-  // animations de la page Le jeu
-} */
+
+if (localStorage.getItem('theme') === 'autumn') {
+  interrupteur.checked = true
+}
+
+// Au changement, on sauvegarde
+interrupteur.addEventListener("change", () => {
+  if (interrupteur.checked) {
+    localStorage.setItem('theme', 'autumn')
+  } else {
+    localStorage.setItem('theme', 'coffee')
+  }
+})

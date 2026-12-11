@@ -4,5 +4,5 @@
 @import "lucide-static/font/lucide.css";
 
 @plugin "daisyui" {
-  themes: autumn --default, coffee --prefersdark;
+  themes: coffee  --default, autumn;
 }
