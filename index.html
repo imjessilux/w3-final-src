@@ -12,7 +12,7 @@
   <!-- HEADER ========================================-->
   <header>
     <!-- navbar==================== -->
-    <div class="neutral flex items-center navbar bg-base-100 shadow-sm">
+    <div class="neutral flex items-center navbar bg-base-100 shadow-md/30">
       <div class="navbar-start">
         <div class="dropdown">
           <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
@@ -32,7 +32,7 @@
       <div class="navbar-center hidden lg:flex">
         <ul class="flex gap-8 menu menu-horizontal px-1">
           <li>
-            <a class="bg-base-300 text-primary p text-xl" href="./index.html">Accueil</a>
+            <a class="shadow-md/30 bg-base-300 text-primary p text-xl" href="./index.html">Accueil</a>
           </li>
           <li><a class="text-primary text-xl" href="./jeu.html">Jeu</a></li>
           <li>
@@ -45,7 +45,7 @@
         <label class="swap">
           <!-- this hidden checkbox controls the state -->
           <input id="btn-ambiance" type="checkbox" />
-          <audio id="ambiance" src="./public/audio/ambiance_sergepavkinmusic-lonely-voyager-511930.mp3"></audio>
+          <audio id="ambiance" src="./src/assets/audio/ambiance_sergepavkinmusic-lonely-voyager-511930.mp3"></audio>
           <!-- volume on icon -->
           <svg class="swap-on fill-current" xmlns="http://www.w3.org/2000/svg" width="30" height="30"
             viewBox="0 0 24 24">
@@ -79,17 +79,19 @@
 
     
   </header>
-  <!-- MAIN============================================================ -->
+  <!-- MAIN   ============================================================ -->
   <main class="flex flex-col justify-center align-center">
     <!-- HERO ------------------------ -->
     <section class="relative min-h-120 grid place-items-center">
       <img src="./public/icons.svg" alt="" class="absolute inset-0 object-cover" />
-      <div class="absolute inset-0 bg-black/50"></div>
-      <div class="relative text-center">
-        <p class="text-amber-500 text-8xl font-[bungee]">LAVACASH</p>
+      <div class="absolute inset-0 bg-black/50"></div> <!-- black over -->
+      <div class=" relative text-center">
+        <p class="titre-jeu text-amber-600 text-8xl font-[bungee]">LAVACASH</p>
       </div>
     </section>
-    <!-- section LANCEMENT ------------- -->
+    <!-- LAVE --  -->
+    <img class="absolute z-0" id="lave" src="./src/images/laveee.webp" alt="">
+    <!-- section LANCEMENT ---------------- -->
     <section class="my-18 flex flex-col gap-4 items-center">
       <div class="grid grid-cols-2">
         <div class="card  bg-base-300 items-center justify-center flex flex-col">
