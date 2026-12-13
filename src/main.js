@@ -9,7 +9,6 @@ const interrupteur = document.querySelector("#theme")
 if (localStorage.getItem('theme') === 'autumn') {
   interrupteur.checked = true
 }
-// Au changement, on sauvegarde
 interrupteur.addEventListener("change", () => {
   if (interrupteur.checked) {
     localStorage.setItem('theme', 'autumn')
@@ -21,9 +20,7 @@ interrupteur.addEventListener("change", () => {
 /* BOUTON AMBIANCE --------- */
 /* const ambiance = document.querySelector("#ambiance") */
 const btnAmbiance = document.querySelector("#btn-ambiance")
-ambiance.volume = 0.2;
-
-
+ambiance.volume = 0.4;
 
 btnAmbiance.addEventListener("change", () => {
   let etaAmbiance = ambiance.paused;

@@ -3,7 +3,7 @@
 
 <head>
   <meta charset="UTF-8" />
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/svg+xml" href="./src/images/logo_square.png" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Lavacash</title>
 </head>
@@ -13,7 +13,7 @@
   <header>
     <!-- navbar==================== -->
     <div class="neutral flex items-center navbar bg-base-100 shadow-md/30">
-      <div class="navbar-start">
+      <div class="navbar-start px-3">
         <div class="dropdown">
           <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
             <svg aria-label="Menu" xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
@@ -27,12 +27,13 @@
             <li><a href="./contact.html">Contact</a></li>
           </ul>
         </div>
-        <a class="btn btn-ghost text-xl">L</a>
+        <img class="max-h-10" src="./src/images/logo_lavacash.png" alt="">
       </div>
       <div class="navbar-center hidden lg:flex">
         <ul class="flex gap-8 menu menu-horizontal px-1">
           <li>
-            <a class="shadow-md/30 bg-base-300 text-primary p text-xl" href="./index.html">Accueil</a>
+            <a class="shadow-md/30 shadow-amber-500/100 bg-base-300 text-primary p text-xl"
+              href="./index.html">Accueil</a>
           </li>
           <li><a class="text-primary text-xl" href="./jeu.html">Jeu</a></li>
           <li>
@@ -40,7 +41,7 @@
           </li>
         </ul>
       </div>
-      <div class="navbar-end gap-4">
+      <div class="navbar-end gap-4 pr-3">
         <!-- BUTTON VOLUME===== -->
         <label class="swap">
           <!-- this hidden checkbox controls the state -->
@@ -77,10 +78,10 @@
       </div>
     </div>
 
-    
+
   </header>
   <!-- MAIN   ============================================================ -->
-  <main class="flex flex-col justify-center align-center">
+  <main class="gap-16 flex flex-col justify-center align-center">
     <!-- HERO ------------------------ -->
     <section class="relative min-h-120 grid place-items-center">
       <img src="./public/icons.svg" alt="" class="absolute inset-0 object-cover" />
@@ -90,31 +91,39 @@
       </div>
     </section>
     <!-- LAVE --  -->
-    <img class="absolute z-0" id="lave" src="./src/images/laveee.webp" alt="">
+    <div class="z-3 min-w-100vw absolute  w-400 min-h-50vh  bg-center bg-repeat-x absolute z-0"
+      style="background-image: url(./src/images/laveee.webp) ;" id="lave">
+
+    </div>
+    <!--  <img class="absolute z-0" id="lave" src="./src/images/laveee.webp" alt=""> -->
     <!-- section LANCEMENT ---------------- -->
-    <section class="my-18 flex flex-col gap-4 items-center">
-      <div class="grid grid-cols-2">
-        <div class="card  bg-base-300 items-center justify-center flex flex-col">
-          <p>En ligne depuis &NonBreakingSpace;:</p>
-          <p>03/12/2026</p>
+    <section class="my-18 flex flex-col gap-14  items-center">
+      <div class="mb-6 grid grid-cols-2 gap-14 items-center justify-center ">
+        <div class="gap-4 card h-70 bg-base-300 items-center justify-center flex flex-col">
+          <p class="text-xl">En ligne depuis &NonBreakingSpace;:</p>
+          <p class="text-5xl ">03/12/2026</p>
         </div>
 
-        <div class="card">
-          <p>disponible sur le web pour</p>
+        <div class="gap-4 card h-70 w-150 bg-base-300 items-center justify-center">
+         <p class="text-xl">disponible sur le web pour</p>
           <span class="text-9xl">
             <span class="icon-monitor"> </span>
           </span>
+           
         </div>
+      </div>
 
-        <div class="card">
-          d
-        </div>
+      <div class="bg-base-300 pt-4 card justify-center items-center">
+        <p class="text-2xl">Jouer maintenant</p>
+         <iframe class="rounded-md" frameborder="0"
+          src="https://itch.io/embed/5403175?border_width=3&amp;bg_color=f18b38&amp;fg_color=000000&amp;link_color=512d1d&amp;border_color=423633"
+          width="600" height="171"><a href="https://imjessilux.itch.io/lavacash">Lavacash by imjessilux</a></iframe>
       </div>
     </section>
   </main>
   <!-- FOOTER============================================================= -->
-  <footer class="mt-30">
-    <p>
+  <footer class=" py-10 flex justify-center items-center z-40 mt-30 bg-base-300 ">
+    <p class="z-4">
       Projet étudiant réalisé par Jessi. <br />
       Techniques d'intégration multimédia, Collège Montmorency.<br />
       Non affilié aux titulaires des droits.
