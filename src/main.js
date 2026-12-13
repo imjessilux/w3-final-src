@@ -1,17 +1,17 @@
 import "./style.css"
 import { gsapAnimations } from "./gsap.js"
-
+import "./contact.js"
 
 gsapAnimations()
 
 /* LOCALDATA THEME--------------- */
 const interrupteur = document.querySelector("#theme")
-if (localStorage.getItem('theme') === 'autumn') {
+if (localStorage.getItem('theme') === 'caramelatte') {
   interrupteur.checked = true
 }
 interrupteur.addEventListener("change", () => {
   if (interrupteur.checked) {
-    localStorage.setItem('theme', 'autumn')
+    localStorage.setItem('theme', 'caramelatte')
   } else {
     localStorage.setItem('theme', 'coffee')
   }

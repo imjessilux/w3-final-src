@@ -8,9 +8,14 @@
 @import '@fontsource/short-stack';
 
 @plugin "daisyui" {
-  themes: coffee  --default, autumn;
+  themes: coffee  --default, caramellatte;
 }
-
+@plugin "daisyui/theme" {
+  name: "caramellatte";
+  --color-primary: blue;
+  --color-secondary: teal;
+  --base-100: --base-200;
+}
 
 body {
   font-family: "Short Stack";

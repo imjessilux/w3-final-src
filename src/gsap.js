@@ -1,17 +1,28 @@
 import gsap from "gsap"
 import { ScrollTrigger } from "gsap/ScrollTrigger"
 import { SplitText } from "gsap/SplitText"
+import { MorphSVGPlugin } from "gsap/MorphSVGPlugin"
+
+gsap.registerPlugin(MorphSVGPlugin)
 gsap.registerPlugin(ScrollTrigger)
 gsap.registerPlugin(SplitText)
 
 export function gsapAnimations() {
 
-    const splitLavacash = SplitText.create(".titre-jeu", { type: "chars" })
-
-    gsap
-
-
+    document.querySelector("#btn-ambiance").addEventListener("click", () => {
+        if (play) {
+            gsap.to("#volume-on", { morphSVG: "#mute", duration: 0.4 });
+        } else {
+            gsap.to("#volume-on", {
+                morphSVG: "#volume-on",
+                duration: 0.4
+            })
+        }
+    })
+    
+   
     if (document.querySelector("#lave")) {
+        const splitLavacash = SplitText.create(".titre-jeu", { type: "chars" })
         gsap.from("#lave", { y: "100vh" })
      
 
