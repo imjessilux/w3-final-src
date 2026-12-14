@@ -12,6 +12,9 @@ if (formulaire) {
     const bouton = formulaire.querySelector("button[type='submit']")
     const retour = document.querySelector("#alerte")
 
+    const SonReussi = document.querySelector("#AudioEnvoyer")
+    const  SonErreur = document.querySelector("#AudioErreur")
+
     formulaire.addEventListener("submit", (event) => {
         event.preventDefault() // évite le rechargement de la page
         bouton.disabled = true // évite les envois en double
@@ -26,14 +29,17 @@ if (formulaire) {
             .then(() => {
                 // ✅ Succès
                 retour.className = "alert alert-success"
-                retour.textContent = "Merci ! Votre message a bien été envoyé."
+                retour.textContent = "Votre message a bien été envoyé."
                 formulaire.reset()
-                // + son, animation 🤷
+                // + son, animation 
+                SonReussi.play();
+
             })
             .catch(() => {
                 // ❌ Erreur
                 retour.className = "alert alert-error"
-                retour.textContent = "Oups ! L'envoi a échoué. Veuillez réessayer plus tard."
+                retour.textContent = "L'envoi a échoué. Veuillez réessayer plus tard."
+                SonErreur.play()
             })
             .finally(() => {
                 bouton.disabled = false
