@@ -25,3 +25,9 @@ header a {
  font-family: 'Nerko One';
  font-size: x-large;
 }
+
+.title {
+  font-family: 'Nerko One';
+  font-size: xx-large;
+  text-transform: uppercase;
+}

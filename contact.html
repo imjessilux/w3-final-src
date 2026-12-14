@@ -8,9 +8,9 @@
   <title>Lavacash</title>
 </head>
 
-<body>
+<body class="justify-between flex flex-col h-screen justify-between">
   <!-- HEADER ========================================-->
-  <header>
+  <header class="flex">
     <!-- navbar==================== -->
     <div class="neutral flex items-center navbar bg-base-100 shadow-md/30">
       <div class="navbar-start px-3">
@@ -81,12 +81,39 @@
 
   </header>
   <!-- MAIN   ============================================================ -->
-  <main class="gap-16 flex flex-col justify-center align-center">
-   
-    
+  <main class="flex flex-col justify-center align-center grow ">
+    <section class="flex flex-col gap-6 items-center justify-self-center justify-between py-10">
+      <form id="mon_formulaire" class="min-w-80 w-1/4 gap-5 flex flex-col ali justify-center">
+        <!-- input email -->
+       <p class="self-center text-2xl title"> Contactez-nous </p>
+        <label class="input validator w-full">
+          <svg class="h-[1em] opacity-50" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <g stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5" fill="none" stroke="currentColor">
+              <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+            </g>
+          </svg>
+          <input type="email" name="email" placeholder="mail@site.com" required />
+        </label>
+        <div class="validator-hint hidden">Entrer un email valide</div>
+        <!-- input sujet email -->
+        <input name="mon_sujet" type="text" class="input  w-full" placeholder="Sujet" />
+        <!-- INPUT AREA TEXT ---- -->
+        <fieldset class="fieldset w-full">
+          <textarea required name="mon_message" class="textarea h-24  w-full" placeholder="Votre message"></textarea>
+        </fieldset>
+        <!-- bouton envoyer -->
+        <button type="submit" class="btn self-center btn-wide btn-primary">Envoyer</button>
+
+         <div id="alerte" role="alert"></div>
+      </form>
+
+
+    </section>
+
   </main>
   <!-- FOOTER============================================================= -->
-  <footer class=" py-10 flex justify-center items-center z-40 mt-30 bg-base-300 ">
+  <footer class=" py-10 flex justify-center items-center z-40  bg-base-300 flex-end ">
     <p class="z-4">
       Projet étudiant réalisé par Jessi. <br />
       Techniques d'intégration multimédia, Collège Montmorency.<br />
