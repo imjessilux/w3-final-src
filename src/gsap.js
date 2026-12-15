@@ -29,9 +29,9 @@ export function gsapAnimations() {
      /* TIMELINE lave */
 
         gsap.timeline()
-            .to("#lave", { y: "30vh", ease: "power2.out", duration: 1.6, })
+            .to("#lave", { y: "20vh", ease: "power2.out", duration: 1.6, })
             .from(splitLavacash.chars, {opacity:0, y: "80vh",ease: "power4.out",duration: 2.1,stagger: 0.2}, "-=1.2")
-            .to("#lave", {})
+            .to("#lave", {top: "55vh", ease: "power1.out", scrollTrigger: {trigger: ".section-contenu",  start: "top 80%", end: "bottom 50%", scrub: 2, toggleActions: "reverse none none play", }})
     }
         /* Animation du formulaire contact  */
     if (document.querySelector("#mon_formulaire")) {
@@ -41,6 +41,11 @@ export function gsapAnimations() {
             duration: 1.5
          }) 
       
+    }
+
+    /* ANimation 3 DIV accueil */
+    if (document.querySelector(".lancement")) {
+        gsap.from(".lancement" , { y: 90, duration: 0.2, scrollTrigger: {markers: true, trigger: ".lancement", start: "top 85%"}})
     }
      
 

@@ -1,6 +1,8 @@
 import "./style.css"
 import "./contact.js"
 
+import "./galerie.js"
+
 import { gsapAnimations } from "./gsap.js"
 
 gsapAnimations()

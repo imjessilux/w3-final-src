@@ -27,7 +27,7 @@
             <li><a href="./contact.html">Contact</a></li>
           </ul>
         </div>
-        <img class="max-h-8" src="./src/images/logo_lavacash.png" alt="">
+        <img class="max-h-8 logo-nav" src="./src/images/logo_lavacash.png" alt="">
       </div>
       <div class="navbar-center hidden lg:flex">
         <ul class="flex gap-8 menu menu-horizontal px-1">
@@ -48,16 +48,19 @@
           <input id="btn-ambiance" type="checkbox" />
           <audio id="ambiance" src="./src/assets/audio/ambiance_sergepavkinmusic-lonely-voyager-511930.mp3"></audio>
           <!-- volume on icon -->
-          <svg class="swap-on fill-current" xmlns="http://www.w3.org/2000/svg" width="30" height="30"
-            viewBox="0 0 24 24">
-            <path
-              d="M14,3.23V5.29C16.89,6.15 19,8.83 19,12C19,15.17 16.89,17.84 14,18.7V20.77C18,19.86 21,16.28 21,12C21,7.72 18,4.14 14,3.23M16.5,12C16.5,10.23 15.5,8.71 14,7.97V16C15.5,15.29 16.5,13.76 16.5,12M3,9V15H7L12,20V4L7,9H3Z" />
-          </svg>
-          <!-- volume off icon -->
-          <svg class="swap-off fill-current" xmlns="http://www.w3.org/2000/svg" width="30" height="30"
-            viewBox="0 0 24 24">
-            <path
+          <svg class=" fill-current" xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24">
+            <defs>
+              <path id="volume-on"
+                d="M14,3.23V5.29C16.89,6.15 19,8.83 19,12C19,15.17 16.89,17.84 14,18.7V20.77C18,19.86 21,16.28 21,12C21,7.72 18,4.14 14,3.23M16.5,12C16.5,10.23 15.5,8.71 14,7.97V16C15.5,15.29 16.5,13.76 16.5,12M3,9V15H7L12,20V4L7,9H3Z" />
+            </defs>
+            <!--  </svg> -->
+            <!-- volume off icon -->
+            <!--  <svg class=" fill-current" xmlns="http://www.w3.org/2000/svg" width="30" height="30"
+            viewBox="0 0 24 24"> -->
+
+            <path id="mute"
               d="M3,9H7L12,4V20L7,15H3V9M16.59,12L14,9.41L15.41,8L18,10.59L20.59,8L22,9.41L19.41,12L22,14.59L20.59,16L18,13.41L15.41,16L14,14.59L16.59,12Z" />
+
           </svg>
         </label>
 
@@ -77,58 +80,33 @@
         </label>
       </div>
     </div>
-
-
   </header>
   <!-- MAIN   ============================================================ -->
   <main class="gap-16 flex flex-col justify-center align-center">
-    <!-- HERO ------------------------ -->
-    <section class="relative min-h-120 grid place-items-center">
-      <img src="./public/icons.svg" alt="" class="absolute inset-0 object-cover" />
-      <div class="absolute inset-0 bg-black/50"></div> <!-- black over -->
-      <div class=" relative text-center">
-        <p class="titre-jeu text-amber-600 text-8xl font-[bungee]">LAVACASH</p>
-      </div>
-    </section>
-    <!-- LAVE --  -->
-    <div class="z-3 min-w-100vw absolute  w-400 min-h-50vh  bg-center bg-repeat-x absolute z-0"
-      style="background-image: url(./src/images/laveee.webp) ;" id="lave">
+    <!-- Gallerie image ici  -->
+    <div id="galerie" class="grid gap-4">
+      <a data-pswp-width="" data-pswp-height="" href="">
+        <img src="" loading="lazy" alt="">
 
+        <a data-pswp-width="" data-pswp-height="" href="">
+          <img src="" loading="lazy" alt="">
+        </a>
+
+        <a data-pswp-width="" data-pswp-height="" href="">
+          <img src="" loading="lazy" alt="">
+        </a>
+      </a>
     </div>
-    <!--  <img class="absolute z-0" id="lave" src="./src/images/laveee.webp" alt=""> -->
-    <!-- section LANCEMENT ---------------- -->
-    <section class="my-18 flex flex-col gap-14  items-center">
-      <div class="mb-6 grid grid-cols-2 gap-14 items-center justify-center ">
-        <div class="gap-4 card h-70 bg-base-300 items-center justify-center flex flex-col">
-          <p class="text-xl">En ligne depuis &NonBreakingSpace;:</p>
-          <p class="text-5xl ">03/12/2026</p>
-        </div>
-
-        <div class="gap-4 card h-70 w-150 bg-base-300 items-center justify-center">
-         <p class="text-xl">disponible sur le web pour</p>
-          <span class="text-9xl">
-            <span class="icon-monitor"> </span>
-          </span>
-           
-        </div>
-      </div>
-
-      <div class="bg-base-300 pt-4 card justify-center items-center">
-        <p class="text-2xl">Jouer maintenant</p>
-         <iframe class="rounded-md" frameborder="0"
-          src="https://itch.io/embed/5403175?border_width=3&amp;bg_color=f18b38&amp;fg_color=000000&amp;link_color=512d1d&amp;border_color=423633"
-          width="600" height="171"><a href="https://imjessilux.itch.io/lavacash">Lavacash by imjessilux</a></iframe>
-      </div>
-    </section>
   </main>
   <!-- FOOTER============================================================= -->
-  <footer class=" py-10 flex justify-center items-center z-40 mt-30 bg-base-300 ">
+  <footer class="mt-19 relative z-4 py-10 flex justify-center items-center z-40 bg-base-300 ">
     <p class="z-4">
       Projet étudiant réalisé par Jessi. <br />
       Techniques d'intégration multimédia, Collège Montmorency.<br />
       Non affilié aux titulaires des droits.
     </p>
   </footer>
+
 
   <script type="module" src="/src/main.js"></script>
 </body>
