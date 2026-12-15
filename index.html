@@ -3,7 +3,7 @@
 
 <head>
   <meta charset="UTF-8" />
-  <link rel="icon" type="image/svg+xml" href="./src/images/logo_square.png" />
+  <link rel="icon" type="image/svg+xml" href="./src/assets/images/logo_square.png" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Lavacash</title>
 </head>
@@ -14,20 +14,20 @@
     <!-- navbar==================== -->
     <div class="neutral flex items-center navbar bg-base-100 shadow-md/30">
       <div class="navbar-start px-3">
-        <div class="dropdown">
+        <div class="dropdown mr-4">
           <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
             <svg aria-label="Menu" xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
               stroke="currentColor">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" />
             </svg>
           </div>
-          <ul tabindex="-1" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
-            <li><a href="./index.html">Accueil</a></li>
+          <ul tabindex="-1" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3  w-60 p-2 shadow">
+            <li><a class="shadow-md/30 shadow-amber-500/100 bg-base-300" href="./index.html">Accueil</a></li>
             <li><a href="./jeu.html">Jeu</a></li>
             <li><a href="./contact.html">Contact</a></li>
           </ul>
         </div>
-        <img class="max-h-8 logo-nav" src="./src/images/logo_lavacash.png" alt="">
+        <img class="max-h-8 logo-nav" src="./src/assets/images/logo_lavacash.png" alt="">
       </div>
       <div class="navbar-center hidden lg:flex">
         <ul class="flex gap-8 menu menu-horizontal px-1">
@@ -85,16 +85,20 @@
   <!-- MAIN   ============================================================ -->
   <main class="gap-16 flex flex-col justify-center align-center">
     <!-- HERO ------------------------ -->
-    <section class="relative min-h-120 grid place-items-center">
-      <img src="./public/icons.svg" alt="" class="absolute inset-0 object-cover" />
-      <div class="absolute inset-0 bg-black/50"></div> <!-- black over -->
-      <div class=" relative text-center">
+    <section class="shadow-md relative min-h-180 grid place-items-center overflow-hidden">
+      <!-- <img src="./public/icons.svg" alt="" class="absolute inset-0 object-cover" /> -->
+      <video autoplay loop muted playsinline  class="-top-20 absolute inset-0 object-cover" src="./src/assets/video/video-hero.webm">
+        <source src="./src/assets/video/video-accueil.webm">
+      </video>
+      <div class="absolute inset-0 bg-black/70"></div> <!-- black over -->
+      <div class=" relative text-center -top-10 grid gap-17">
         <p class="titre-jeu text-amber-600 text-8xl font-[bungee]">LAVACASH</p>
+        <button id="btn-jouer" class="shadow-lg/30 shadow-amber-500/100 btn bg-base-content text-base-100 title py-6 tracking-wider">JOUER MAINTENANT </button>
       </div>
     </section>
     <!-- LAVE --  -->
   <div class="z-0 min-w-100vw fixed  w-full min-h-259  bg-center bg-repeat-x absolute z-0"
-      style="background-image: url(./src/images/laveee.webp) ;" id="lave">
+      style="background-image: url(./src/assets/images/laveee.webp) ;" id="lave">
 
     </div>
     <!-- section LANCEMENT ---------------- -->

@@ -25,12 +25,11 @@ export function gsapAnimations() {
     if (document.querySelector("#lave")) {
         const splitLavacash = SplitText.create(".titre-jeu", { type: "chars" })
         gsap.from("#lave", { y: "70vh" })
-
      /* TIMELINE lave */
-
         gsap.timeline()
             .to("#lave", { y: "20vh", ease: "power2.out", duration: 1.6, })
-            .from(splitLavacash.chars, {opacity:0, y: "80vh",ease: "power4.out",duration: 2.1,stagger: 0.2}, "-=1.2")
+            .from(splitLavacash.chars, {opacity:0, y: "80vh",ease: "power4.out",duration: 2.1,stagger: 0.2}, "-=1")
+            .from("#btn-jouer", {opacity : 0, y: -40 ,duration: 2.7},"-=1.5" )
             .to("#lave", {top: "55vh", ease: "power1.out", scrollTrigger: {trigger: ".section-contenu",  start: "top 80%", end: "bottom 50%", scrub: 2, toggleActions: "reverse none none play", }})
     }
         /* Animation du formulaire contact  */

@@ -17,6 +17,19 @@
   --base-100: --base-200;
 }
 
+
+@plugin "daisyui/theme" {
+  name: "coffee";
+  --color-secondary: oklch(0.8679 0.0651 88.6);
+}
+
+[data-theme="coffee"] {
+  .btn-accent {
+    
+  }
+}
+
+
 body {
   font-family: "Short Stack";
 }
