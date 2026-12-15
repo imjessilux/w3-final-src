@@ -4,9 +4,11 @@ import "photoswipe/style.css"
 
 if (document.querySelector("#galerie")) {
   const lightbox = new PhotoSwipeLightbox({
-    gallery: "#galerie",     // le conteneur de la galerie
-    children: "a",           // les liens à l'intérieur
-    pswpModule: PhotoSwipe,  // le core
+    gallery: "#galerie",     
+    children: "a",  
+    wheelToZoom: true,         
+    pswpModule: PhotoSwipe,  
+      padding: { top: 20, bottom: 20, left: 20, right: 20}
   })
 
   lightbox.init()

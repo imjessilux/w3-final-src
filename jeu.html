@@ -5,7 +5,7 @@
   <meta charset="UTF-8" />
   <link rel="icon" type="image/svg+xml" href="./src/assets/images/logo_square.png" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Lavacash</title>
+  <title>Lavacash - Jeu</title>
 </head>
 
 <body>
@@ -23,7 +23,7 @@
           </div>
           <ul tabindex="-1" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
             <li><a href="./index.html">Accueil</a></li>
-            <li><a href="./jeu.html">Jeu</a></li>
+            <li><a class="shadow-md/30 shadow-amber-500/100 bg-base-300 " href="./jeu.html">Jeu</a></li>
             <li><a href="./contact.html">Contact</a></li>
           </ul>
         </div>
@@ -32,10 +32,10 @@
       <div class="navbar-center hidden lg:flex">
         <ul class="flex gap-8 menu menu-horizontal px-1">
           <li>
-            <a class="shadow-md/30 shadow-amber-500/100 bg-base-300 text-primary p text-xl"
+            <a class="text-primary p text-xl"
               href="./index.html">Accueil</a>
           </li>
-          <li><a class="text-primary text-xl" href="./jeu.html">Jeu</a></li>
+          <li><a class="shadow-md/30 shadow-amber-500/100 bg-base-300  text-primary text-xl" href="./jeu.html">Jeu</a></li>
           <li>
             <a class="text-primary text-xl" href="./contact.html">Contact</a>
           </li>
@@ -53,11 +53,6 @@
               <path id="volume-on"
                 d="M14,3.23V5.29C16.89,6.15 19,8.83 19,12C19,15.17 16.89,17.84 14,18.7V20.77C18,19.86 21,16.28 21,12C21,7.72 18,4.14 14,3.23M16.5,12C16.5,10.23 15.5,8.71 14,7.97V16C15.5,15.29 16.5,13.76 16.5,12M3,9V15H7L12,20V4L7,9H3Z" />
             </defs>
-            <!--  </svg> -->
-            <!-- volume off icon -->
-            <!--  <svg class=" fill-current" xmlns="http://www.w3.org/2000/svg" width="30" height="30"
-            viewBox="0 0 24 24"> -->
-
             <path id="mute"
               d="M3,9H7L12,4V20L7,15H3V9M16.59,12L14,9.41L15.41,8L18,10.59L20.59,8L22,9.41L19.41,12L22,14.59L20.59,16L18,13.41L15.41,16L14,14.59L16.59,12Z" />
 
@@ -82,47 +77,49 @@
     </div>
   </header>
   <!-- MAIN   ============================================================ -->
-  <main class="gap-16 flex flex-col justify-center align-center">
+  <main class=" pt-9 gap-16 flex flex-col justify-center align-center">
     <!-- Gallerie image ici  -->
     <section>
-      <div id="galerie" class="card grid gap-4">
-        <a data-pswp-width="" data-pswp-height="" href="">
-          <img src="" loading="lazy" alt="">
+      <div id="galerie" class="px-5 card grid grid-cols-3 gap-4">
+        <a data-pswp-width="1777" data-pswp-height="762" href="./public/captures/ss-cover-mini.webp">
+          <img src="./src/assets/images/ss-cover-mini.webp" loading="lazy" alt="">
 
-          <a data-pswp-width="" data-pswp-height="" href="">
-            <img src="" loading="lazy" alt="">
+          <a data-pswp-width="1817" data-pswp-height="862" href="./public/captures/ss-lvl2.webp">
+            <img src="./src/assets/images/ss-lvl2-mini.webp" loading="lazy" alt="">
           </a>
 
-          <a data-pswp-width="" data-pswp-height="" href="">
-            <img src="" loading="lazy" alt="">
+          <a data-pswp-width="2062" data-pswp-height="1108" href="./public/captures/ss-taxi.webp">
+            <img src="./src/assets/images/ss-taxi-mini.webp" loading="lazy" alt="">
           </a>
         </a>
       </div>
     </section>
 
     <!-- Concept univers  -->
-    <section>
+    <section class="grid grid-cols-2 justify-items-center items-center gap-5 ">
 
-      <div class="grid grid-cols-2">
-        <div>
+    
+        <div class="max-w-4/5 justify-self-end">
           <!-- Concept et mise en situation -->
-          <p>À cause du changement climatique, dorénavant de la lave est à la place qu’auraient dû être les lacs et la
+           <div class="bg-base-300 rounded-md pl-2"> <p class="title m-3">Concept et histoire</p>  </div>
+           
+          <p class="text-lg ">À cause du changement climatique, dorénavant de la lave est à la place qu’auraient dû être les lacs et la
             mer.
-            La lave peut même émerger du sol par moment. Vous êtes maladivement sans-soucis et ne pensez qu’à vous
+            La lave peut même émerger du sol à tout moment. Vous êtes maladivement sans-soucis et ne pensez qu’à vous
             enrichir
-            des objets abandonnés que vous pourrez trouvés. Vous explorer des zone dangereuse, celles qui ont le plus de
-            merveilles. Mais la lave est imprédictable et redoutable et en plus, vous n’avez pas tout le temps du monde
+            des objets abandonnés que vous pourrez trouver. Vous explorer des zones dangereuses, celles qui ont le plus de
+            merveilles. Mais, la lave est imprédictable et redoutable.  De plus, vous n’avez pas tout le temps du monde
             pour
-            pratiquer votre activité.</p>
+            pratiquer votre activité de pilleur.</p>
           <br>
-          <p>Un mix du concept "le sol c'est de la lave' et une chasse au trésors, le monde est dans un piteu état et il
+          <p class="text-lg" >Un mix du concept "le sol c'est de la lave' et une chasse au trésors, le monde est dans un piteu état et il
             faut trouver tout les objets cachés sans mourir dans la lave ou échouer au temps.</p>
         </div>
         <!-- Contrôle pour jouer  -->
-        <div>
+        <div class="max-w-4/5 justify-self-start">
 
         </div>
-      </div>
+      
 
     </section>
     <!-- Parcours joueur -->
