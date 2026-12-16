@@ -10,7 +10,7 @@ gsap.registerPlugin(SplitText)
 export function gsapAnimations() {
     /*  */
     document.querySelector("#btn-ambiance").addEventListener("change", () => {
-        if ( document.querySelector("#btn-ambiance").checked) {
+        if (document.querySelector("#btn-ambiance").checked) {
             gsap.to("#mute", { morphSVG: "#volume-on", duration: 0.4 });
         } else {
             gsap.to("#mute", {
@@ -18,35 +18,55 @@ export function gsapAnimations() {
                 duration: 0.4
             })
         }
-      
+
     })
-    
-   /* Animation LAVE + Titre  */
+
+    /* Animation LAVE + Titre  */
     if (document.querySelector("#lave")) {
         const splitLavacash = SplitText.create(".titre-jeu", { type: "chars" })
         gsap.set("#lave", { y: "70vh" })
-     /* TIMELINE lave */
+        /* TIMELINE lave */
         gsap.timeline()
             .to("#lave", { y: "20vh", ease: "power2.out", duration: 1.6, })
-            .from(splitLavacash.chars, {opacity:0, y: "80vh",ease: "power4.out",duration: 2.1,stagger: 0.2}, "-=1")
-            .from("#btn-jouer", {opacity : 0, y: -40 ,duration: 2.7},"-=1.5" )
-            .to("#lave", {top: "70vh", ease: "power1.out", scrollTrigger: { trigger: ".section-contenu", start: "top 80%", end: "bottom 60%", scrub: 1.5, toggleActions: "reverse none none play", }})
+            .from(splitLavacash.chars, { opacity: 0, y: "80vh", ease: "power4.out", duration: 2.1, stagger: 0.2 }, "-=1")
+            .from("#btn-jouer", { opacity: 0, y: -40, duration: 2.7 }, "-=1.5")
+            .to("#lave", { top: "70vh", ease: "power1.out", scrollTrigger: { trigger: ".section-contenu", start: "top 80%", end: "bottom 60%", scrub: 1.5, toggleActions: "reverse none none play", } })
     }
-        /* Animation du formulaire contact  */
+    /* Animation du formulaire contact  */
     if (document.querySelector("#mon_formulaire")) {
-         gsap.from("#mon_formulaire", {
+        gsap.from("#mon_formulaire", {
             opacity: 0,
             y: 30,
             duration: 1.5
-         }) 
-      
+        })
+
     }
 
     /* ANimation 3 DIV accueil */
     if (document.querySelector(".lancement")) {
-        gsap.from(".lancement" , { y: 50, opacity: 0, duration: 0.5, scrollTrigger: {markers: true, trigger: ".lancement", start: "top 75%", end: "bottom 60%", toggleActions: "play none none reverse",}})
+        gsap.from(".lancement", { y: 50, opacity: 0, duration: 0.5, scrollTrigger: { markers: true, trigger: ".lancement", start: "top 75%", end: "bottom 60%", toggleActions: "play none none reverse", } })
     }
-     
+
+    /* Page de jeu */
+    if (document.querySelector("#galerie")) {
+
+
+        gsap.timeline()
+            .from("#galerie", { x: -700, ease: "power1.out", duration: 1 })
+            .from(".photo-1", { x: -60, opacity: 0, duration: 0.5, }, "-=0.2")
+             .from(".photo-2", { x: -70, opacity: 0, duration: 0.5, }, "-=0.2")
+              .from(".photo-3", { x: -80, opacity: 0, duration: 0.5, }, "-=0.2")
+
+        gsap.from("#concept-ctrl", {
+            y: -50,
+            duration: 1,
+            opacity: 0,
+
+        })
+
+
+
+    }
 
 
 }
