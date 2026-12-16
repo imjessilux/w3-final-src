@@ -83,10 +83,10 @@
   <!-- MAIN   ============================================================ -->
   <main class="flex flex-col justify-center align-center grow ">
     <section class="flex flex-col gap-6 items-center justify-self-center justify-between py-10">
-      <form id="mon_formulaire" class="min-w-80 w-1/4 gap-5 flex flex-col ali justify-center">
+      <form id="mon_formulaire" class="min-w-80 w-2/5 gap-5 flex flex-col ali justify-center">
         <!-- input email -->
        <p class="self-center text-2xl title"> Contactez-nous </p>
-        <label class="input validator w-full">
+        <label class="input validator w-full text-lg ">
           <svg class="h-[1em] opacity-50" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
             <g stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5" fill="none" stroke="currentColor">
               <rect width="20" height="16" x="2" y="4" rx="2"></rect>
@@ -94,15 +94,15 @@
           </svg>
           <input type="email" name="courriel" placeholder="mail@site.com" required />
         </label>
-        <div class="validator-hint hidden">Entrer un email valide</div>
+        <div class="validator-hint hidden text-lg">Entrer un email valide</div>
         <!-- input sujet email -->
-        <input name="sujet" type="text" class="input  w-full" placeholder="Sujet" />
+        <input name="sujet" type="text" class="text-lg input  w-full" placeholder="Sujet" />
         <!-- INPUT AREA TEXT ---- -->
         <fieldset class="fieldset w-full">
-          <textarea required name="message" class="textarea h-24  w-full" placeholder="Votre message"></textarea>
+          <textarea required name="message" class="text-lg textarea h-24  w-full" placeholder="Votre message"></textarea>
         </fieldset>
         <!-- bouton envoyer -->
-        <button type="submit" class="btn self-center btn-wide btn-primary">Envoyer</button>
+        <button type="submit" class="text-lg btn self-center btn-wide btn-primary">Envoyer</button>
 
          <div id="alerte" role="alert"></div>
          <audio id="AudioEnvoyer" src="./src/audio/confirm-selection-_vadim_makes_sound-game-ui-sound-2.mp3"></audio>
