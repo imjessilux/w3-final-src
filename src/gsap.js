@@ -24,13 +24,13 @@ export function gsapAnimations() {
    /* Animation LAVE + Titre  */
     if (document.querySelector("#lave")) {
         const splitLavacash = SplitText.create(".titre-jeu", { type: "chars" })
-        gsap.from("#lave", { y: "70vh" })
+        gsap.set("#lave", { y: "70vh" })
      /* TIMELINE lave */
         gsap.timeline()
             .to("#lave", { y: "20vh", ease: "power2.out", duration: 1.6, })
             .from(splitLavacash.chars, {opacity:0, y: "80vh",ease: "power4.out",duration: 2.1,stagger: 0.2}, "-=1")
             .from("#btn-jouer", {opacity : 0, y: -40 ,duration: 2.7},"-=1.5" )
-            .to("#lave", {top: "70vh", ease: "power1.out", scrollTrigger: {markers: true, trigger: ".section-contenu",  start: "top 80%", end: "bottom 60%", scrub: 1.5, toggleActions: "reverse none none play", }})
+            .to("#lave", {top: "70vh", ease: "power1.out", scrollTrigger: { trigger: ".section-contenu", start: "top 80%", end: "bottom 60%", scrub: 1.5, toggleActions: "reverse none none play", }})
     }
         /* Animation du formulaire contact  */
     if (document.querySelector("#mon_formulaire")) {
@@ -44,7 +44,7 @@ export function gsapAnimations() {
 
     /* ANimation 3 DIV accueil */
     if (document.querySelector(".lancement")) {
-        gsap.from(".lancement" , { y: 90, duration: 0.2, scrollTrigger: {trigger: ".lancement", start: "top 85%", toggleActions: "reverse none none play",}})
+        gsap.from(".lancement" , { y: 50, opacity: 0, duration: 0.5, scrollTrigger: {markers: true, trigger: ".lancement", start: "top 75%", end: "bottom 60%", toggleActions: "play none none reverse",}})
     }
      
 

@@ -32,10 +32,10 @@
       <div class="navbar-center hidden lg:flex">
         <ul class="flex gap-8 menu menu-horizontal px-1">
           <li>
-            <a class="text-primary p text-xl"
-              href="./index.html">Accueil</a>
+            <a class="text-primary p text-xl" href="./index.html">Accueil</a>
           </li>
-          <li><a class="shadow-md/30 shadow-amber-500/100 bg-base-300  text-primary text-xl" href="./jeu.html">Jeu</a></li>
+          <li><a class="shadow-md/30 shadow-amber-500/100 bg-base-300  text-primary text-xl" href="./jeu.html">Jeu</a>
+          </li>
           <li>
             <a class="text-primary text-xl" href="./contact.html">Contact</a>
           </li>
@@ -80,46 +80,87 @@
   <main class=" pt-9 gap-16 flex flex-col justify-center align-center">
     <!-- Gallerie image ici  -->
     <section>
-      <div id="galerie" class="rounded-none bg-base-content p-5 card grid grid-cols-3 gap-4 justify-items-center items-center">
+      <div id="galerie"
+        class="rounded-none bg-base-content p-5 card grid grid-cols-3 gap-4 justify-items-center items-center">
         <a data-pswp-width="1777" data-pswp-height="762" href="./public/captures/ss-cover-mini.webp">
-          <img src="./src/assets/images/ss-cover-mini.webp" loading="lazy" alt="">
+          <img class="rounded-lg" src="./src/assets/images/ss-cover-mini.webp" loading="lazy" alt="">
 
           <a data-pswp-width="1817" data-pswp-height="862" href="./public/captures/ss-lvl2.webp">
-            <img src="./src/assets/images/ss-lvl2-mini.webp" loading="lazy" alt="">
+            <img class="rounded-lg"  src="./src/assets/images/ss-lvl2-mini.webp" loading="lazy" alt="">
           </a>
 
           <a data-pswp-width="2062" data-pswp-height="1108" href="./public/captures/ss-taxi.webp">
-            <img src="./src/assets/images/ss-taxi-mini.webp" loading="lazy" alt="">
+            <img class="rounded-lg"  src="./src/assets/images/ss-taxi-mini.webp" loading="lazy" alt="">
           </a>
         </a>
       </div>
     </section>
 
-    <!-- Concept univers  -->
-    <section class="grid grid-cols-2 justify-items-center items-center gap-5 ">
+    <!-- Concept univers  + contrôles -->
+    <section class="grid grid-cols-[1.5fr_1fr] justify-items-center items-center px-30">
 
-    
-        <div class="max-w-4/5 justify-self-end">
-          <!-- Concept et mise en situation -->
-           <div class="bg-base-300 rounded-md pl-2"> <p class="title m-3">Concept et histoire</p>  </div>
-           
-          <p class="text-lg ">À cause du changement climatique, dorénavant de la lave est à la place qu’auraient dû être les lacs et la
-            mer.
-            La lave peut même émerger du sol à tout moment. Vous êtes maladivement sans-soucis et ne pensez qu’à vous
-            enrichir
-            des objets abandonnés que vous pourrez trouver. Vous explorer des zones dangereuses, celles qui ont le plus de
-            merveilles. Mais, la lave est imprédictable et redoutable.  De plus, vous n’avez pas tout le temps du monde
-            pour
-            pratiquer votre activité de pilleur.</p>
-          <br>
-          <p class="text-lg" >Un mix du concept "le sol c'est de la lave' et une chasse au trésors, le monde est dans un piteu état et il
-            faut trouver tout les objets cachés sans mourir dans la lave ou échouer au temps.</p>
-        </div>
-        <!-- Contrôle pour jouer  -->
-        <div class="max-w-4/5 justify-self-start">
 
+      <div class="max-w-4/5 justify-self-end self-start">
+        <!-- Concept et mise en situation -->
+        <div class="bg-base-300 rounded-md pl-2 mb-3">
+          <p class="title ">Concept et histoire</p>
         </div>
-      
+
+        <p class="text-lg ">À cause du changement climatique, dorénavant de la lave est à la place qu’auraient dû être
+          les lacs et la
+          mer.
+          La lave peut même émerger du sol à tout moment. Vous êtes maladivement sans-soucis et ne pensez qu’à vous
+          enrichir
+          des objets abandonnés que vous pourrez trouver. Vous explorer des zones dangereuses, celles qui ont le plus de
+          merveilles. Mais, la lave est imprédictable et redoutable. De plus, vous n’avez pas tout le temps du monde
+          pour
+          pratiquer votre activité de pilleur.</p>
+        <br>
+        <p class="text-lg">Un mix du concept "le sol c'est de la lave' et une chasse au trésors, le monde est dans un
+          piteu état et il
+          faut trouver tout les objets cachés sans mourir dans la lave ou échouer au temps.</p>
+      </div>
+      <!-- Contrôle pour jouer  -->
+      <div class="max-w-4/5 w-auto self-start ">
+
+        <div class="flex flex-col text-xl gap-4 ">
+          <div class=" flex gap-4 bg-base-300 w-full rounded-md pl-2 mb-3 h-48px">
+            <p class="title">Contrôles</p>
+           <svg xmlns="http://www.w3.org/2000/svg" width="45" height="45" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-keyboard preview-icon"><path d="M10 8h.01"/><path d="M12 12h.01"/><path d="M14 8h.01"/><path d="M16 12h.01"/><path d="M18 8h.01"/><path d="M6 8h.01"/><path d="M7 16h10"/><path d="M8 12h.01"/><rect width="20" height="16" x="2" y="4" rx="2"/></svg>
+          </div>
+          
+          <div class="flex justify-between">
+            <p class="pr-5">Se déplacer </p>
+            <div>
+              <kbd class="kbd kbd-xl">W</kbd>
+            <kbd class="kbd kbd-xl">A</kbd>
+            <kbd class="kbd kbd-xl">S</kbd>
+            <kbd class="kbd kbd-xl">D</kbd>
+            </div>
+            
+          </div>
+
+          <div class="flex justify-between">
+            <p>Courir</p>
+            <kbd class="kbd kbd-xl">Shift</kbd>
+          </div>
+
+          <div class="flex justify-between">
+            <p>Prendre des objets</p>
+            <kbd class="kbd kbd-xl">E</kbd>
+          </div>
+
+          <div class="flex justify-between">
+            <p>Utiliser le power-up</p>
+            <kbd class="kbd kbd-xl">F</kbd>
+          </div>
+          <div class="flex justify-between">
+            <p>Pauser le jeu</p>
+            <kbd class="kbd kbd-xl">Esc</kbd>
+          </div>
+        </div>
+
+      </div>
 
     </section>
     <!-- Parcours joueur -->
