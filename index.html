@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-theme="coffee">
+<html lang="fr" data-theme="coffee" class="transition-colors">
 
 <head>
   <meta charset="UTF-8" />
@@ -91,9 +91,10 @@
         <source src="./src/assets/video/video-accueil.webm">
       </video>
       <div class="absolute inset-0 bg-black/70"></div> <!-- black over -->
-      <div class=" relative text-center -top-10 grid gap-17">
+      <div class=" relative text-center -top-20 grid gap-17">
         <p class="titre-jeu text-amber-600 text-8xl font-[bungee]">LAVACASH</p>
-        <button id="btn-jouer" class="hover:bg-amber-600 shadow-lg/30 shadow-amber-500/100 btn bg-base-content  text-base-100 title py-6 tracking-wider">JOUER MAINTENANT </button>
+        <a href="https://imjessilux.itch.io/lavacash" id="btn-jouer" target="_blank" class="transition-colors hover:bg-amber-600 shadow-lg/30 shadow-amber-500/100 btn bg-base-content  text-base-100 title py-6 tracking-wider">JOUER MAINTENANT</a>
+       <!--  <button id="btn-jouer" class="transition-colors hover:bg-amber-600 shadow-lg/30 shadow-amber-500/100 btn bg-base-content  text-base-100 title py-6 tracking-wider">JOUER MAINTENANT </button> -->
       </div>
     </section>
     <!-- LAVE --  -->
@@ -102,16 +103,16 @@
 
     </div>
     <!-- section LANCEMENT ---------------- -->
-    <section class=" my-50 flex flex-col gap-14  items-center">
-      <div class="section-contenu mb-6 grid grid-cols-2 gap-14 justify-items-center items-center max-w-screen">
+    <section class=" my-50 flex flex-col gap-14  items-center px-10">
+      <div class="section-contenu mb-6 max-lg:w-full grid lg:grid-cols-2 gap-14 justify-items-center items-center max-w-screen">
         <!--  -->
-        <div class="lancement relative z-4 gap-4 card h-70 w-130 bg-base-300 items-center justify-center">
+        <div class="lancement  z-4 gap-4 p-6 card h-70 w-full lg:w-125 bg-base-300 items-center justify-center">
           <p class="text-xl font-bold">En ligne depuis &NonBreakingSpace;:</p>
-          <p class="text-6xl " style="font-family: Nerko One;">03/12/2026</p>
+          <p class="md:text-6xl text-5xl" style="font-family: Nerko One;">03/12/2026</p>
         </div>
         <!--  -->
-        <div class="lancement relative z-4 gap-4 card h-70 w-130 bg-base-300 items-center justify-center">
-         <p class="text-xl font-bold">disponible sur le web pour</p>
+        <div class="lancement  z-4 p-6 gap-4 card h-70 w-full min-w-1/3 bg-base-300 items-center justify-center">
+         <p class="text-xl font-bold text-center">disponible sur le web pour</p>
           <span class="text-9xl">
             <span class="icon-monitor"> </span>
           </span>
@@ -120,7 +121,7 @@
       </div>
       <!--  -->
       <div class="lancement relative z-4 bg-base-300 pt-4 card justify-center items-center">
-        <p class="text-2xl font-bold">Jouer maintenant</p>
+        <a href="https://imjessilux.itch.io/lavacash" class="transition-all hover:text-amber-600 hover:scale-105 text-2xl font-bold">Jouer maintenant</a>
          <iframe class="rounded-md shadow-lg" frameborder="0"
           src="https://itch.io/embed/5403175?border_width=3&amp;bg_color=f18b38&amp;fg_color=000000&amp;link_color=512d1d&amp;border_color=423633"
           width="600" height="181"><a href="https://imjessilux.itch.io/lavacash">Lavacash by imjessilux</a></iframe>

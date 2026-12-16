@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-theme="coffee">
+<html lang="fr" data-theme="coffee" class="transition-colors">
 
 <head>
   <meta charset="UTF-8" />
@@ -81,29 +81,30 @@
     <!-- Gallerie image ici  -->
     <section>
       <div id="galerie"
-        class="rounded-none bg-base-content p-5 card grid grid-cols-3 gap-4 justify-items-center items-center">
-        <a class="photo-1 hover:scale-105  relative" data-pswp-width="1777" data-pswp-height="762"
-          href="./public/captures/ss-cover-mini.webp">
-          <img class=" photo-1 rounded-lg" src="./src/assets/images/ss-cover-mini.webp" loading="lazy" alt="">
-
-          <a class="photo-2 relative hover:scale-105" data-pswp-width="1817" data-pswp-height="862"
-            href="./public/captures/ss-lvl2.webp">
-            <img class="rounded-lg" src="./src/assets/images/ss-lvl2-mini.webp" loading="lazy" alt="">
-          </a>
-
-          <a class="photo-3 relative hover:scale-105" data-pswp-width="2062" data-pswp-height="1108"
-            href="./public/captures/ss-taxi.webp">
-            <img class="rounded-lg" src="./src/assets/images/ss-taxi-mini.webp" loading="lazy" alt="">
-          </a>
+        class="rounded-none bg-base-content p-5 card grid-cols-2 grid md:grid-cols-3 gap-4 justify-items-center items-center">
+        <a class="photo-1" data-pswp-width="1777" data-pswp-height="762" href="./public/captures/ss-cover-mini.webp">
+          <img class="rounded-lg hover:scale-105 transition-all " src="./src/assets/images/ss-cover-mini.webp"
+            loading="lazy" alt="">
         </a>
+        <a class="photo-2 " data-pswp-width="1817" data-pswp-height="862" href="./public/captures/ss-lvl2.webp">
+          <img class="hover:scale-105  rounded-lg transition-all " src="./src/assets/images/ss-lvl2-mini.webp"
+            loading="lazy" alt="">
+        </a>
+
+        <a class="photo-3" data-pswp-width="2062" data-pswp-height="1108" href="./public/captures/ss-taxi.webp">
+          <img class="rounded-lg hover:scale-105 transition-all" src="./src/assets/images/ss-taxi-mini.webp"
+            loading="lazy" alt="">
+        </a>
+
       </div>
     </section>
 
     <!-- Concept univers  + contrôles -->
-    <section id="concept-ctrl" class="grid grid-cols-[1.5fr_1fr] justify-items-center items-center px-30">
+    <section id="concept-ctrl"
+      class=" px-5 md:px-10 lg:px-30 grid grid-cols-[1.5fr_1fr] justify-items-center items-center ">
 
 
-      <div class="max-w-4/5 justify-self-end self-start">
+      <div class="max-w-4/5 lg:justify-self-end self-start">
         <!-- Concept et mise en situation -->
         <div class="bg-base-300 rounded-md pl-2 mb-3">
           <p class="title ">Concept et histoire</p>
@@ -124,7 +125,7 @@
           faut trouver tout les objets cachés sans mourir dans la lave ou échouer au temps.</p>
       </div>
       <!-- Contrôle pour jouer  -->
-      <div class="max-w-4/5 w-auto self-start ">
+      <div class="max-w-4/5 min-w-60 w-auto self-start ">
 
         <div class="flex flex-col text-xl gap-4 ">
           <div class=" flex gap-4 bg-base-300 w-full rounded-md pl-2 mb-3 h-48px">
@@ -170,7 +171,7 @@
             <kbd class="kbd kbd-xl">F</kbd>
           </div>
           <div class="flex justify-between">
-            <p>Pauser le jeu</p>
+            <p>Mettre en pause le jeu</p>
             <kbd class="kbd kbd-xl">Esc</kbd>
           </div>
         </div>

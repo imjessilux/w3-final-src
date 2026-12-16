@@ -12,8 +12,8 @@
 }
 @plugin "daisyui/theme" {
   name: "caramellatte";
-  --color-primary: blue;
-  --color-secondary: teal;
+  --color-primary: ;
+  --color-secondary: ;
   --base-100: --base-200;
 }
 

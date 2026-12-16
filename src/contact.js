@@ -20,9 +20,9 @@ if (formulaire) {
         bouton.disabled = true // évite les envois en double
 
         const templateParams = {
-            mon_sujet: formulaire.sujet.value,     // <input name="sujet">
-            mon_message: formulaire.message.value, // <textarea name="message">
-            email: formulaire.courriel.value,      // <input name="courriel">
+            mon_sujet: formulaire.sujet.value,    
+            mon_message: formulaire.message.value, 
+            email: formulaire.courriel.value,   
         }
 
         emailjs.send(SERVICE_ID, TEMPLATE_ID, templateParams)
@@ -31,7 +31,7 @@ if (formulaire) {
                 retour.className = "alert alert-success"
                 retour.textContent = "Votre message a bien été envoyé."
                 formulaire.reset()
-                // + son, animation 
+               
                 SonReussi.play();
 
             })
