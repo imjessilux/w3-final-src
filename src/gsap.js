@@ -2,7 +2,9 @@ import gsap from "gsap"
 import { ScrollTrigger } from "gsap/ScrollTrigger"
 import { SplitText } from "gsap/SplitText"
 import { MorphSVGPlugin } from "gsap/MorphSVGPlugin"
+import { MotionPathPlugin } from "gsap/MotionPathPlugin"
 
+gsap.registerPlugin(MotionPathPlugin)
 gsap.registerPlugin(MorphSVGPlugin)
 gsap.registerPlugin(ScrollTrigger)
 gsap.registerPlugin(SplitText)
@@ -48,15 +50,15 @@ export function gsapAnimations() {
         gsap.from(".lancement", { y: 50, opacity: 0, duration: 0.5, scrollTrigger: { markers: true, trigger: ".lancement", start: "top 75%", end: "bottom 60%", toggleActions: "play none none reverse", } })
     }
 
-    /* Page de jeu */
+    /* Page de jeu ======================= */
     if (document.querySelector("#galerie")) {
 
         /* Animation galerie et ses photos */
         gsap.timeline()
             .from("#galerie", { x: -700, ease: "power1.out", duration: 1 })
             .from(".photo-1", { x: -60, opacity: 0, duration: 0.5, }, "-=0.2")
-             .from(".photo-2", { x: -70, opacity: 0, duration: 0.5, }, "-=0.2")
-              .from(".photo-3", { x: -80, opacity: 0, duration: 0.5, }, "-=0.2")
+            .from(".photo-2", { x: -70, opacity: 0, duration: 0.5, }, "-=0.2")
+            .from(".photo-3", { x: -80, opacity: 0, duration: 0.5, }, "-=0.2")
 
         gsap.from("#concept-ctrl", {
             y: -50,
